@@ -417,3 +417,45 @@ details p {
     border-color: var(--accent-color);
     box-shadow: 0 0.35rem 1rem rgba(0, 0, 0, 0.08);
 }
+
+
+.back-link-row {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1.75rem;
+}
+
+.button-small {
+    padding: 0.55rem 0.95rem;
+    font-size: 0.78rem;
+    letter-spacing: 0.03rem;
+}
+
+.site-footer.compact-footer {
+    padding: 2.5rem 8%;
+    font-size: 0.85rem;
+}
+
+.compact-footer .section-title {
+    margin-bottom: 1.25rem;
+    font-size: 1.35rem;
+}
+
+.compact-footer .section-title::after {
+    width: 2rem;
+    margin-top: 0.65rem;
+}
+
+.compact-footer p {
+    margin: 0.35rem 0;
+    line-height: 1.45;
+}
+
+.compact-footer .footer-nav {
+    margin: 0.9rem 0;
+    font-size: 0.8rem;
+}
+
+.compact-footer .copyright {
+    font-size: 0.75rem;
+}
