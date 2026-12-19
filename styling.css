@@ -396,3 +396,13 @@ details p {
         margin-top: 0.25rem;
     }
 }
+
+.welcome-list {
+    margin: 1rem 0 1.25rem;
+    padding-left: 1.5rem;
+}
+
+.welcome-list li {
+    margin-bottom: 0.4rem;
+    font-size: 1.1rem;
+}
