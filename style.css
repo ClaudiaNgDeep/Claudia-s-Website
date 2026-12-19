@@ -520,3 +520,8 @@ details p {
 .service-card-list li:last-child {
     margin-bottom: 0;
 }
+
+section[id],
+footer[id] {
+    scroll-margin-top: 6.5rem;
+}
