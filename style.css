@@ -219,11 +219,17 @@ h3,
     box-shadow: 0 0.35rem 1.2rem rgba(0, 0, 0, 0.08);
 }
 
-.two-column,
-.service-grid {
+.two-column {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.75rem;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.75rem;
+    align-items: stretch;
 }
 
 .panel,
@@ -284,6 +290,36 @@ details p {
     font-size: 1.05rem;
 }
 
+.service-card-link {
+    display: flex;
+    color: inherit;
+    text-decoration: none;
+}
+
+.service-card-link .service-card {
+    width: 100%;
+}
+
+.service-card-link:hover .service-card {
+    border-color: var(--accent-color);
+    box-shadow: 0 0.35rem 1rem rgba(0, 0, 0, 0.08);
+}
+
+.service-card-list {
+    margin: 0;
+    padding-left: 1.25rem;
+    text-align: left;
+    font-size: 1.05rem;
+}
+
+.service-card-list li {
+    margin-bottom: 0.5rem;
+}
+
+.service-card-list li:last-child {
+    margin-bottom: 0;
+}
+
 .fee-list {
     margin: 0;
 }
@@ -339,79 +375,6 @@ details p {
     font-size: 0.85rem;
 }
 
-@media (max-width: 860px) {
-    .site-header {
-        align-items: flex-start;
-        flex-direction: column;
-    }
-
-    .site-nav {
-        justify-content: flex-start;
-    }
-
-    .about-container,
-    .two-column,
-    .service-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .portrait img {
-        margin: 0 auto;
-    }
-    
-    .service-grid {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 1.75rem;
-    }
-    .service-card-link {
-        display: flex;
-        color: inherit;
-        text-decoration: none;
-    }
-    
-    .service-card-link .service-card {
-        width: 100%;
-    }
-}
-
-@media (max-width: 560px) {
-    .site-header,
-    .section,
-    .site-footer {
-        padding-left: 1.25rem;
-        padding-right: 1.25rem;
-    }
-
-    .hero {
-        min-height: 31rem;
-    }
-
-    .hero-keywords {
-        font-size: 0.86rem;
-    }
-
-    .panel,
-    .service-card {
-        padding: 1.35rem;
-    }
-
-    .book-gallery {
-        grid-template-columns: 1fr;
-        max-width: 13rem;
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    .fee-list div {
-        display: block;
-    }
-
-    .fee-list dd {
-        margin-top: 0.25rem;
-    }
-}
-
 .welcome-list {
     margin: 1rem 0 1.25rem;
     padding-left: 1.5rem;
@@ -421,18 +384,6 @@ details p {
     margin-bottom: 0.4rem;
     font-size: 1.1rem;
 }
-
-.service-card-link {
-    color: inherit;
-    text-decoration: none;
-    display: block;
-}
-
-.service-card-link:hover .service-card {
-    border-color: var(--accent-color);
-    box-shadow: 0 0.35rem 1rem rgba(0, 0, 0, 0.08);
-}
-
 
 .back-link-row {
     display: flex;
@@ -475,11 +426,6 @@ details p {
     font-size: 0.75rem;
 }
 
-.service-hero {
-    min-height: 22rem;
-    padding: 4.5rem 1.5rem;
-}
-
 .service-hero,
 .clinical-hero {
     min-height: 36rem;
@@ -505,24 +451,76 @@ details p {
 
 .service-hero .hero-role,
 .clinical-hero .hero-role {
-    margin: 0 0 1rem;
+    margin: 0 auto 1rem;
+    max-width: 46rem;
     color: var(--text-muted);
     font-family: "Playfair Display", Georgia, serif;
-    font-size: clamp(1.6rem, 4vw, 2.6rem);
+    font-size: clamp(1.4rem, 3vw, 2.2rem);
     font-style: italic;
 }
 
-.service-card-list {
-    margin: 0;
-    padding-left: 1.25rem;
-    text-align: left;
-    font-size: 1.05rem;
+@media (max-width: 1024px) {
+    .service-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 
-.service-card-list li {
-    margin-bottom: 0.5rem;
+@media (max-width: 860px) {
+    .site-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .site-nav {
+        justify-content: flex-start;
+    }
+
+    .about-container,
+    .two-column,
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .portrait img {
+        margin: 0 auto;
+    }
 }
 
-.service-card-list li:last-child {
-    margin-bottom: 0;
+@media (max-width: 560px) {
+    .site-header,
+    .section,
+    .site-footer {
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+    }
+
+    .hero,
+    .service-hero,
+    .clinical-hero {
+        min-height: 31rem;
+    }
+
+    .hero-keywords {
+        font-size: 0.86rem;
+    }
+
+    .panel,
+    .service-card {
+        padding: 1.35rem;
+    }
+
+    .book-gallery {
+        grid-template-columns: 1fr;
+        max-width: 13rem;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .fee-list div {
+        display: block;
+    }
+
+    .fee-list dd {
+        margin-top: 0.25rem;
+    }
 }
