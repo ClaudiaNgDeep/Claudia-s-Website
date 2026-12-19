@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Structured supervision and professional development with Dr Claudia Ng Deep.">
+    <meta name="robots" content="index, follow">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests">
+    <link rel="canonical" href="https://claudiangdeep.github.io/Claudia-s-Website/supervision.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Structured Supervision &amp; Professional Development | Dr Claudia Ng Deep">
+    <meta property="og:description" content="Structured supervision and professional development with Dr Claudia Ng Deep.">
+    <meta property="og:image" content="https://claudiangdeep.github.io/Claudia-s-Website/assets/images/room.jpg">
+    <meta property="og:url" content="https://claudiangdeep.github.io/Claudia-s-Website/supervision.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Structured Supervision &amp; Professional Development | Dr Claudia Ng Deep</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="site.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a href="index.html#Welcome" class="logo">Dr Claudia Ng Deep</a>
+        <nav class="site-nav" aria-label="Primary navigation">
+            <a href="index.html#Welcome" data-en="Welcome" data-pt="Bem Vindo">Welcome</a>
+            <a href="index.html#about-me" data-en="About Me" data-pt="Sobre Mim">About Me</a>
+            <a href="index.html#publications" data-en="Publications" data-pt="Publicações">Publications</a>
+            <a href="index.html#services" data-en="Services" data-pt="Serviços">Services</a>
+            <a href="index.html#fees" data-en="Fees" data-pt="Honorários">Fees</a>
+            <a href="#contact" data-en="Contact" data-pt="Contato">Contact</a>
+            <button type="button" class="language-toggle" id="langToggle" aria-pressed="false">EN | PT</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="service-hero">
+            <div class="hero-content">
+                <h1 data-en="Structured Supervision &amp; Professional Development" data-pt="Supervisão Estruturada e Desenvolvimento Profissional">Structured Supervision &amp; Professional Development</h1>
+                <p class="hero-role" data-en="Creating space for reflection, learning and professional growth" data-pt="Criar espaço para reflexão, aprendizagem e crescimento profissional">Creating space for reflection, learning and professional growth</p>
+                <div class="back-link-row">
+                    <a href="index.html#services" class="button button-small" data-en="Return to Main Page" data-pt="Voltar à Página Principal">Return to Main Page</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="content-container narrow about-copy">
+                <p data-en="Clinical, compassionate and assertive supervision is an essential part of safe, ethical and reflective psychological practice." data-pt="A supervisão clínica assertiva e compassiva constitui uma componente essencial de uma prática psicológica segura, ética e refletida.">Clinical, compassionate and assertive supervision is an essential part of safe, ethical and reflective psychological practice.</p>
+                <p data-en="I offer a collaborative and supportive space for psychologists and other eligible professionals to reflect on their clinical work, explore professional challenges and strengthen their practice." data-pt="Disponibilizo um espaço colaborativo e de apoio, destinado a psicólogos e outros profissionais elegíveis, para a reflexão sobre a sua prática clínica, a exploração de desafios profissionais e o reforço das suas competências de intervenção.">I offer a collaborative and supportive space for psychologists and other eligible professionals to reflect on their clinical work, explore professional challenges and strengthen their practice.</p>
+                <p data-en="Drawing on my experience across different clinical settings, I aim to ensure that professionals are enabled to do their jobs safely, to the best of their ability and that they feel valued as a result. I encourage thoughtful self-reflection, professional curiosity and the integration of evidence-informed approaches." data-pt="Com base na minha experiência em diversos contextos clínicos, procuro assegurar que os profissionais disponham das condições necessárias para exercer a sua atividade de forma segura e ao mais alto nível, sentindo-se, consequentemente, valorizados. Promovo a auto-reflexão crítica, a curiosidade profissional e a integração de abordagens fundamentadas em evidências.">Drawing on my experience across different clinical settings, I aim to ensure that professionals are enabled to do their jobs safely, to the best of their ability and that they feel valued as a result. I encourage thoughtful self-reflection, professional curiosity and the integration of evidence-informed approaches.</p>
+
+                <h2 class="section-title" data-en="Areas for Supervision" data-pt="Áreas que podem ser exploradas na supervisão">Areas for Supervision</h2>
+                <ul class="welcome-list">
+                    <li data-en="Psychological assessment and clinical formulation" data-pt="Avaliação psicológica e formulação clínica">Psychological assessment and clinical formulation</li>
+                    <li data-en="Therapeutic relationships and intervention planning" data-pt="Relação terapêutica e planeamento da intervenção">Therapeutic relationships and intervention planning</li>
+                    <li data-en="Complex clinical presentations &amp; case discussion" data-pt="Apresentações clínicas complexas e discussão de casos clínicos">Complex clinical presentations &amp; case discussion</li>
+                    <li data-en="Ethical dilemmas and professional responsibilities" data-pt="Dilemas éticos e responsabilidades profissionais">Ethical dilemmas and professional responsibilities</li>
+                    <li data-en="Reflective practice and professional identity" data-pt="Prática refletida e identidade profissional">Reflective practice and professional identity</li>
+                    <li data-en="The emotional impact of clinical work" data-pt="Impacto emocional do trabalho clínico">The emotional impact of clinical work</li>
+                    <li data-en="Professional development and career progression" data-pt="Desenvolvimento profissional e progressão na carreira">Professional development and career progression</li>
+                </ul>
+
+                <h2 class="section-title" data-en="My Approach to Supervision" data-pt="A minha abordagem à supervisão">My Approach to Supervision</h2>
+                <ul class="welcome-list">
+                    <li data-en="I value regular supervision that is collaborative, respectful, structured and responsive to the supervisee's learning needs" data-pt="Valorizo uma supervisão regular e colaborativa, respeitosa, estruturada e adaptada às necessidades de aprendizagem do supervisionado">I value regular supervision that is collaborative, respectful, structured and responsive to the supervisee's learning needs</li>
+                    <li data-en="The aim is to support professional development while maintaining appropriate standards of clinical responsibility, competence and patient safety through a correct risk assessment" data-pt="O objetivo é apoiar o desenvolvimento profissional, mantendo padrões adequados de responsabilidade clínica, competência e a segurança dos utentes através de uma adequada avaliação dos riscos">The aim is to support professional development while maintaining appropriate standards of clinical responsibility, competence and patient safety through a correct risk assessment</li>
+                    <li data-en="Supervision arrangements, eligibility and scope are discussed individually." data-pt="As condições, elegibilidade e âmbito da supervisão são discutidos individualmente.">Supervision arrangements, eligibility and scope are discussed individually.</li>
+                    <li data-en="For psychologists, trainees and relevant healthcare professionals" data-pt="Dirigida a psicólogos, psicólogos em formação e outros profissionais de saúde elegíveis">For psychologists, trainees and relevant healthcare professionals</li>
+                </ul>
+
+                <p><strong data-en="Enquiries and collaboration opportunities are welcome." data-pt="São bem-vindos contactos e propostas de colaboração.">Enquiries and collaboration opportunities are welcome.</strong></p>
+
+                <div class="back-link-row">
+                    <a href="index.html#services" class="button button-small" data-en="Return to Main Page" data-pt="Voltar à Página Principal">Return to Main Page</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="site-footer compact-footer">
+        <div class="content-container">
+            <h2 class="section-title" data-en="Book a Session" data-pt="Agendar uma Sessão">Book a Session</h2>
+            <p><strong>Email:</strong> <a href="mailto:ngdeep.claudia@gmail.com">ngdeep.claudia@gmail.com</a></p
