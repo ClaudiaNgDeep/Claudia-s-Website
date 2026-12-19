@@ -496,3 +496,18 @@ details p {
     font-size: clamp(1.6rem, 4vw, 2.6rem);
     font-style: italic;
 }
+
+.service-card-list {
+    margin: 0;
+    padding-left: 1.25rem;
+    text-align: left;
+    font-size: 1.05rem;
+}
+
+.service-card-list li {
+    margin-bottom: 0.5rem;
+}
+
+.service-card-list li:last-child {
+    margin-bottom: 0;
+}
