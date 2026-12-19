@@ -474,3 +474,10 @@ details p {
     margin-bottom: 0;
     font-size: clamp(1.15rem, 2.5vw, 1.65rem);
 }
+
+
+.clinical-hero {
+    background:
+        linear-gradient(rgba(250, 250, 250, 0.74), rgba(250, 250, 250, 0.74)),
+        url("assets/images/room.jpg") center / cover no-repeat;
+}
