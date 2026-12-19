@@ -479,5 +479,5 @@ details p {
 .clinical-hero {
     background:
         linear-gradient(rgba(250, 250, 250, 0.74), rgba(250, 250, 250, 0.74)),
-        url("assets/images/room.jpg") center / cover no-repeat;
+        url("assets/images/room.jpg") center / cover no-repeat !important;
 }
