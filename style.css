@@ -465,19 +465,28 @@ details p {
     padding: 4.5rem 1.5rem;
 }
 
-.service-hero h1 {
-    margin-bottom: 0.65rem;
-    font-size: clamp(2.2rem, 5vw, 3.5rem);
-}
-
-.service-hero .hero-role {
-    margin-bottom: 0;
-    font-size: clamp(1.15rem, 2.5vw, 1.65rem);
-}
-
-
+.service-hero,
 .clinical-hero {
+    min-height: 22rem;
+    display: grid;
+    place-items: center;
+    padding: 4.5rem 1.5rem;
+    text-align: center;
+    border-bottom: 1px solid var(--border-color);
     background:
         linear-gradient(rgba(250, 250, 250, 0.74), rgba(250, 250, 250, 0.74)),
-        url("assets/images/room.jpg") center / cover no-repeat !important;
+        url("assets/images/room.jpg") center / cover no-repeat;
+}
+
+.service-hero h1,
+.clinical-hero h1 {
+    margin: 0 0 0.65rem;
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-style: italic;
+}
+
+.service-hero .hero-role,
+.clinical-hero .hero-role {
+    margin: 0;
+    font-size: clamp(1.15rem, 2.5vw, 1.65rem);
 }
