@@ -532,3 +532,16 @@ footer[id] {
         linear-gradient(rgba(250, 250, 250, 0.74), rgba(250, 250, 250, 0.74)),
         url("assets/images/publications.jpeg") center / cover no-repeat;
 }
+
+
+.back-link-row {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1.75rem;
+}
+
+.back-link-row .button-small {
+    padding: 0.45rem 0.85rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.05rem;
+}
