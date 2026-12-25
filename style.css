@@ -445,14 +445,25 @@ details p {
     letter-spacing: 0.03rem;
 }
 
+
+
+
+
+
+
+
+
+
+
 .site-footer.compact-footer {
-    padding: 2.5rem 8%;
-    font-size: 0.85rem;
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+    border-top: 1px solid var(--border-color, #E0E0E0);
 }
 
 .compact-footer .section-title {
-    margin-bottom: 1.25rem;
-    font-size: 1.35rem;
+    font-size: 1.25rem;
+    margin-bottom: 1.35rem;
 }
 
 .compact-footer .section-title::after {
@@ -462,7 +473,7 @@ details p {
 
 .compact-footer p {
     margin: 0.35rem 0;
-    line-height: 1.45;
+    line-height: 0.95;
 }
 
 .compact-footer .footer-nav {
