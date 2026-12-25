@@ -440,20 +440,10 @@ details p {
 }
 
 .button-small {
-    padding: 0.55rem 0.95rem;
-    font-size: 0.78rem;
+    padding: 0.55rem 0.9rem;
+    font-size: 0.75rem;
     letter-spacing: 0.03rem;
 }
-
-
-
-
-
-
-
-
-
-
 
 .site-footer.compact-footer {
     text-align: center;
